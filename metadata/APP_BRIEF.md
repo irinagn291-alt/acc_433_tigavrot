@@ -1,4 +1,4 @@
-<!-- gf-brief source=9ebac58b494003c8c59d6bee02a0e87400321adbc28ec91914d178df4b21d0da written=2026-11-30T17:57:14+03:00 -->
+<!-- gf-brief source=9ebac58b494003c8c59d6bee02a0e87400321adbc28ec91914d178df4b21d0da written=2026-11-30T18:00:19+03:00 -->
 # Tigavrot
 
 A pocket printmaking studio for illustrators and anyone who likes making physical-looking paper art. The first screen opens directly onto a working tiger print. Six bundled woodblocks, six pairs of inks and three compositions give each impression a different character.
