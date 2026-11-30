@@ -1,0 +1,5 @@
+Crie xilogravuras de tigres com as ilustrações incluídas no Tigavrot. A bancada já abre com uma gravura editável. Escolha entre seis matrizes, seis pares de tintas e três composições. Coloque o tigre diante de um disco solar ou de ondas, ou forme um padrão com seis impressões. Espelhe a matriz na horizontal e ajuste o deslocamento entre as duas camadas de tinta com prévia em tempo real.
+
+Entalhe à mão diretamente na prévia do papel. Toque para fazer uma marca redonda ou arraste para criar um traço livre, com largura fina ou larga. Você pode desfazer e refazer alterações na gravura atual.
+
+Comece com um dos três modelos ilustrados ou crie uma gravura nova. Reabra, renomeie, duplique e exclua trabalhos pela bancada e pela gaveta de gravuras. As alterações são salvas automaticamente no dispositivo. Você pode exportar a gravura atual como imagem PNG de 2048 × 2560 pixels.

@@ -1,0 +1,8 @@
+Requires iOS or iPadOS 17.0 or later. First launch opens the bench with an editable Sentinel print in Vermilion, using Sun disc, an ink offset of 0.42, mirroring off and no hand cuts.
+
+1. Change the woodblock, ink pair and composition. Toggle mirroring and drag the ink offset slider to see the live preview. Release the slider to save the offset.
+2. Enter Carve by hand. Tap for a round mark and drag for a freehand cut. Switch between fine and broad widths, then finish carving and try undo and redo.
+3. Open a starter edition to add a separate print. Use the grid button to open the drawer. Try reopening a print, creating a new one, duplicating the current one, renaming it from the bench and confirming a deletion. Deleting the last print creates a fresh Sentinel. Relaunch to verify restoration of the drawer and selection.
+4. Tap Export PNG outside carving mode. The native file-save interface lets you choose where to save the 2048 × 2560 PNG and suggests the print title as its filename.
+
+Artwork ships with the app. The drawer and selected print are saved locally in Application Support. There are no runtime permission prompts, sign-in, network client, analytics SDK or app-managed sync. The system file exporter is the only external handoff.

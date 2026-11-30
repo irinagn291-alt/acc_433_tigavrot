@@ -1,0 +1,428 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4B355AE0A0CC24203F834C18 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = DF2B018DF0B8EEA97ACD0664 /* Localizable.xcstrings */; };
+		4E390CB1E59E8962B562C6BD /* PressJourney.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79EAD612F49E139F52086683 /* PressJourney.swift */; };
+		5BB3E50259055BCDE07EE591 /* Art.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4199B57958BAB2B6378A4CBF /* Art.xcassets */; };
+		834F1963124D10FE83E05584 /* Printmaking.swift in Sources */ = {isa = PBXBuildFile; fileRef = C76DB2E82ED1A4BB46C7FEE9 /* Printmaking.swift */; };
+		9F2E688BB0324225CE5EEB42 /* Studio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58249DC9E641333BF9FCC881 /* Studio.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9446B2A9B80BA185BE98AD33 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C6688CD501100FA6EE1C58B4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F5EBEB47837B087520F82045;
+			remoteInfo = StripeAtelier;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4199B57958BAB2B6378A4CBF /* Art.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Art.xcassets; sourceTree = "<group>"; };
+		58249DC9E641333BF9FCC881 /* Studio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Studio.swift; sourceTree = "<group>"; };
+		79EAD612F49E139F52086683 /* PressJourney.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PressJourney.swift; sourceTree = "<group>"; };
+		8250DAA22CC6AA1ECB9418EE /* StripeAtelierUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StripeAtelierUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9619606326374239EE763DFB /* StripeAtelier.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StripeAtelier.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C76DB2E82ED1A4BB46C7FEE9 /* Printmaking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Printmaking.swift; sourceTree = "<group>"; };
+		DF2B018DF0B8EEA97ACD0664 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		12EC868E5594FEDDF34BB735 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9619606326374239EE763DFB /* StripeAtelier.app */,
+				8250DAA22CC6AA1ECB9418EE /* StripeAtelierUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		716430FCB619C1D2930D7327 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				79EAD612F49E139F52086683 /* PressJourney.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		C97CB6F25169D5BA4D93C04B /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				4199B57958BAB2B6378A4CBF /* Art.xcassets */,
+				DF2B018DF0B8EEA97ACD0664 /* Localizable.xcstrings */,
+				C76DB2E82ED1A4BB46C7FEE9 /* Printmaking.swift */,
+				58249DC9E641333BF9FCC881 /* Studio.swift */,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+		D77F7D46A5C75303190BED6A = {
+			isa = PBXGroup;
+			children = (
+				C97CB6F25169D5BA4D93C04B /* Source */,
+				716430FCB619C1D2930D7327 /* UITests */,
+				12EC868E5594FEDDF34BB735 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		22880BC439ED8E8DD65FFB78 /* StripeAtelierUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 728C4D131E72728DBF9DCDF4 /* Build configuration list for PBXNativeTarget "StripeAtelierUITests" */;
+			buildPhases = (
+				1C5FE4F309C89B6A0CBB7015 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1415B14C14A4BC4AFA919F8D /* PBXTargetDependency */,
+			);
+			name = StripeAtelierUITests;
+			packageProductDependencies = (
+			);
+			productName = StripeAtelierUITests;
+			productReference = 8250DAA22CC6AA1ECB9418EE /* StripeAtelierUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		F5EBEB47837B087520F82045 /* StripeAtelier */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD4E16D51F08DC7F93F5695A /* Build configuration list for PBXNativeTarget "StripeAtelier" */;
+			buildPhases = (
+				73EE1B42BBDA993A71EF9A3A /* Sources */,
+				793B96DBBB3B9075DA214D29 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StripeAtelier;
+			packageProductDependencies = (
+			);
+			productName = StripeAtelier;
+			productReference = 9619606326374239EE763DFB /* StripeAtelier.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C6688CD501100FA6EE1C58B4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					22880BC439ED8E8DD65FFB78 = {
+						TestTargetID = F5EBEB47837B087520F82045;
+					};
+				};
+			};
+			buildConfigurationList = C536C86F1C6716CDE4C36987 /* Build configuration list for PBXProject "StripeAtelier" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ar,
+				en,
+				"en-GB",
+				"en-US",
+				"pt-BR",
+				"zh-Hant",
+			);
+			mainGroup = D77F7D46A5C75303190BED6A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 12EC868E5594FEDDF34BB735 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F5EBEB47837B087520F82045 /* StripeAtelier */,
+				22880BC439ED8E8DD65FFB78 /* StripeAtelierUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		793B96DBBB3B9075DA214D29 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BB3E50259055BCDE07EE591 /* Art.xcassets in Resources */,
+				4B355AE0A0CC24203F834C18 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1C5FE4F309C89B6A0CBB7015 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E390CB1E59E8962B562C6BD /* PressJourney.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		73EE1B42BBDA993A71EF9A3A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				834F1963124D10FE83E05584 /* Printmaking.swift in Sources */,
+				9F2E688BB0324225CE5EEB42 /* Studio.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1415B14C14A4BC4AFA919F8D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F5EBEB47837B087520F82045 /* StripeAtelier */;
+			targetProxy = 9446B2A9B80BA185BE98AD33 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		35CDA5586A18729ED408F7A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		44EB3B1485A6844B0631EA47 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tigavrot";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.stripeatelier.press;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		99EFE2D82AFA8C60D650A367 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.stripeatelier.press.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = StripeAtelier;
+			};
+			name = Debug;
+		};
+		9A55A5C5DDFFD0EBF38F3021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.stripeatelier.press.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = StripeAtelier;
+			};
+			name = Release;
+		};
+		AF25CB93419967D3F61B1FCA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Tigavrot";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.graphics-design";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.stripeatelier.press;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B7F8ADCD12A23912AE0CF01E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		728C4D131E72728DBF9DCDF4 /* Build configuration list for PBXNativeTarget "StripeAtelierUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99EFE2D82AFA8C60D650A367 /* Debug */,
+				9A55A5C5DDFFD0EBF38F3021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C536C86F1C6716CDE4C36987 /* Build configuration list for PBXProject "StripeAtelier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35CDA5586A18729ED408F7A2 /* Debug */,
+				B7F8ADCD12A23912AE0CF01E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FD4E16D51F08DC7F93F5695A /* Build configuration list for PBXNativeTarget "StripeAtelier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44EB3B1485A6844B0631EA47 /* Debug */,
+				AF25CB93419967D3F61B1FCA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C6688CD501100FA6EE1C58B4 /* Project object */;
+}
